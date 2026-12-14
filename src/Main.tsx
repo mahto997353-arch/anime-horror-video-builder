@@ -4,7 +4,6 @@ import { AbsoluteFill, useCurrentFrame, interpolate } from "remotion";
 
 export const Main: React.FC = () => {
   const frame = useCurrentFrame();
-
   const zoom = interpolate(frame, [0, 300], [1, 1.15]);
 
   return (
@@ -29,3 +28,4 @@ export const Main: React.FC = () => {
     </AbsoluteFill>
   );
 };
+
